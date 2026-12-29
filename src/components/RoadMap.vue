@@ -28,8 +28,17 @@
   <RoadMapStep when="Spring/Summer 2023">
     <p>Getting funding for the first prototype.</p>
   </RoadMapStep>
+  <RoadMapStep when="2023–2024">
+    <p>The search for land shifts toward Liberland, a young free society where a community like ours can legally exist and build. Members start taking part in its settlement efforts.</p>
+  </RoadMapStep>
+  <RoadMapStep when="2025">
+    <p>Active participation in Liberland's settlement and community building, laying the groundwork for a permanent home for NextKind.</p>
+  </RoadMapStep>
+  <RoadMapStep when="2026">
+    <p>Liberterra becomes the umbrella for our settlement efforts. NextKind continues working within it to secure a place for the community and its first prototypes.</p>
+  </RoadMapStep>
   <RoadMapStep when="Next">
-    <p>Acquiring land, community project, and the beginning of construction.</p>
+    <p>Securing land within Liberterra, resuming prototype work on the automated farm, and the beginning of construction.</p>
   </RoadMapStep>
 </section>
 </template>
