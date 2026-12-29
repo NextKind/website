@@ -39,7 +39,7 @@
   </div>
   <div class="bottom-details">
     <div class="bottom_text">
-      <span class="copyright_text">© 2022 The NextKind. All Rights Reserved.
+      <span class="copyright_text">© 2022–{{ currentYear }} The NextKind. All Rights Reserved.
       </span>
     </div>
   </div>
@@ -55,6 +55,10 @@ import UniversalLink from '@/components/UniversalLink.vue';
 
 export default {
   components: { SocialIcon, UniversalLink },
+  setup() {
+    const currentYear = useState('copyrightYear', () => new Date().getFullYear())
+    return { currentYear }
+  },
   methods: { 
     scrollToTop() {
       window.scrollTo(0,0)
